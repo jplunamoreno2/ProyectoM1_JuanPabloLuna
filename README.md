@@ -51,7 +51,7 @@ Each segment has a recommended action and a KPI to track it (for example: retain
 Run the notebooks from inside `Avances/` (paths are relative):
 
 1. `Avance_EDA.ipynb`: cleans the data and writes `clientes_chicago_limpio.csv`. On the first run, Block 6 warns that the Yelp file is missing; that's expected.
-2. `Avance_API_Yelp.ipynb`: requires a Yelp Fusion API key. Writes the Yelp and integrated CSV files.
+2. `Avance_API_Yelp.ipynb`: requires a Yelp Fusion API key. Copy `.env.example` to `.env` in the repo root and set `YELP_API_KEY` (`.env` is git-ignored). Writes the Yelp and integrated CSV files.
 3. Run `Avance_EDA.ipynb` again to see the Chicago vs Yelp comparison.
 
 The saved notebook outputs show the results of the original run, so you can read them without an API key.
@@ -103,7 +103,7 @@ Cada segmento tiene una acción recomendada y un indicador para medirla. Por eje
 Los notebooks se corren desde la carpeta `Avances/`, porque las rutas son relativas:
 
 1. `Avance_EDA.ipynb`: limpia los datos y genera `clientes_chicago_limpio.csv`. La primera vez, el Bloque 6 avisa que falta el archivo de Yelp; es normal.
-2. `Avance_API_Yelp.ipynb`: requiere una API Key de Yelp Fusion. Genera los CSV de Yelp y la tabla integrada.
+2. `Avance_API_Yelp.ipynb`: requiere una API Key de Yelp Fusion. Copiar `.env.example` como `.env` en la raíz del repositorio y escribir ahí `YELP_API_KEY` (`.env` está en `.gitignore`). Genera los CSV de Yelp y la tabla integrada.
 3. Volver a correr `Avance_EDA.ipynb` para ver la comparación de Chicago con Yelp.
 
 Las salidas guardadas en los notebooks muestran los resultados de la ejecución original, así que se pueden leer sin API Key. La documentación técnica completa está en [README.pdf](Documentacion/README.pdf).
