@@ -1,0 +1,5 @@
+# Credenciales
+.env
+
+# Jupyter
+.ipynb_checkpoints/
